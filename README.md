@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi, I’m Shaik Masroor Ahmed 👋
 
-<!--
-**masroor-sma/masroor-sma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer specializing in **real-time video streaming and media infrastructure**.
 
-Here are some ideas to get you started:
+I work on building **low-latency, scalable video systems** — from just-in-time transcoding and CMAF packaging to multi-DRM playback and edge-based delivery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+- 🎥 Real-time & JIT video transcoding (HLS / DASH / CMAF)
+- ⚡ Low-latency streaming (LL-HLS, LL-DASH)
+- 🔐 Multi-DRM pipelines (Widevine, FairPlay, PlayReady)
+- 🧠 ML-driven video analysis (scene & complexity analysis)
+- 🌍 Edge routing, caching, and acceleration (Cloudflare Workers & KV)
+- 🔁 Distributed backend systems (Kafka, RabbitMQ, FastAPI)
+
+### Tech Stack
+**Languages:** Python, Shell, JavaScript  
+**Video:** FFmpeg, CMAF, ABR Streaming  
+**Backend:** FastAPI, Redis, CockroachDB  
+**Infra:** Cloudflare Workers, Edge Computing, Linux  
+**ML:** CNNs, video analytics pipelines
+
+### Interests
+Video infrastructure • Distributed systems • Edge computing • ML-assisted media optimization
+
+📫 **LinkedIn:** https://www.linkedin.com/in/shaik-masroor-ahmed/
